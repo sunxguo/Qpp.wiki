@@ -18,18 +18,18 @@
 ![comment](http://qpp.fengdukeji.com/uploads/wiki/comment.png)  
 
 ### 2.注册API
-* Http协议地址：http://qpp.fengdukeji.com/api/register  
-* 方法：POST  
-* 传入参数：1) email 2) password  
-* 返回数据：  
-*    格式：JSON  
-*    result: 0->注册成功 1->传入参数为空! 2->Email格式错误! 3->密码长度错误（6~30）! 4->Email已经被注册  
-*    备注：  
-*    示例：  
-* `{`  
-*     `"result": 4,`  
-*     `"data": "This email has been registered!"`  
-* `}`  
+ Http协议地址：http://qpp.fengdukeji.com/api/register  
+ 方法：POST  
+ 传入参数：1) email 2) password  
+ 返回数据：  
+    格式：JSON  
+    result: 0->注册成功 1->传入参数为空! 2->Email格式错误! 3->密码长度错误（6~30）! 4->Email已经被注册  
+    备注：  
+    示例：  
+     `{`  
+         `"result": 4,`  
+         `"data": "This email has been registered!"`  
+     `}`  
 
 ### 3.登录API
 * Http协议地址：http://qpp.fengdukeji.com/api/login
