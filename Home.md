@@ -32,27 +32,27 @@
      `}`  
 
 ### 3.登录API
-* Http协议地址：http://qpp.fengdukeji.com/api/login
-* 方法：POST  
-* 传入参数：1) email 2) password 3) device(设备唯一标识号)  
-* 返回数据：  
-*    格式：JSON  
-*    result: 0->登录成功 1->传入参数错误! 2->Email格式错误! 3->密码长度错误（6~30）! 4->Email不存在! 5->密码错误!
-*    备注：登录成功会返回token，之后和服务器的交互一般都要传入此token作为身份标识  
-*    示例：  
-* {
-*     "result": 0,
-*     "data": {
-*         "token": "2952594bbc00e388905bb195f0321633",
-*         "username": null,
-*         "avatar": null,
-*         "signature": null,
-*         "email": "sunxguo@163.com",
-*         "phone": null,
-*         "name": null,
-*         "gender": null,
-*         "contacts": null,
-*         "time": "0000-00-00 00:00:00",
-*         "device": "11"
-*     }
-* }
+ Http协议地址：http://qpp.fengdukeji.com/api/login
+ 方法：POST  
+ 传入参数：1) email 2) password 3) device(设备唯一标识号)  
+ 返回数据：  
+    格式：JSON  
+    result: 0->登录成功 1->传入参数错误! 2->Email格式错误! 3->密码长度错误（6~30）! 4->Email不存在! 5->密码错误!
+    备注：登录成功会返回token，之后和服务器的交互一般都要传入此token作为身份标识  
+    示例：  
+    {
+        "result": 0,
+        "data": {
+            "token": "2952594bbc00e388905bb195f0321633",
+            "username": null,
+            "avatar": null,
+            "signature": null,
+            "email": "sunxguo@163.com",
+            "phone": null,
+            "name": null,
+            "gender": null,
+            "contacts": null,
+            "time": "0000-00-00 00:00:00",
+            "device": "11"
+        }
+    }
