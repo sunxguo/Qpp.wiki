@@ -4,13 +4,18 @@
 3.登录API
 
 ### 1.数据库基本结构
-用户
-![user](http://qpp.fengdukeji.com/uploads/wiki/user.png)
-消息
-朋友圈
-有声图片
-赞
-评论
+用户  
+![user](http://qpp.fengdukeji.com/uploads/wiki/user.png)  
+消息  
+![message](http://qpp.fengdukeji.com/uploads/wiki/message.png)  
+朋友圈  
+![moment](http://qpp.fengdukeji.com/uploads/wiki/moment.png)  
+有声图片  
+![soundimage](http://qpp.fengdukeji.com/uploads/wiki/soundimage.png)  
+赞  
+![like](http://qpp.fengdukeji.com/uploads/wiki/like.png)  
+评论  
+![comment](http://qpp.fengdukeji.com/uploads/wiki/comment.png)  
 
 ### 2.注册API
 * Http协议地址：http://qpp.fengdukeji.com/api/register  
