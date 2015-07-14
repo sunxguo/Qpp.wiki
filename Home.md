@@ -29,7 +29,8 @@
 * `{`  
 *     `"result": 4,`  
 *     `"data": "This email has been registered!"`  
-* `}`
+* `}`  
+
 ### 3.登录API
 * Http协议地址：http://qpp.fengdukeji.com/api/login
 * 方法：POST  
