@@ -132,18 +132,18 @@
       备注：   
 
 >       示例：
->       http://qpp.fengdukeji.com/api/getAllContacts?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9
-> {
->     "result": 0,
->     "data": [
->         {
->             "id": "25",
->             "note": null,
->             "username": null,
->             "name": null,
->             "email": "1220959492@qq.com",
->             "signature": null,
->             "avatar": null
->         }
->     ]
+>       http://qpp.fengdukeji.com/api/getAllContacts?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9  
+> {  
+>     "result": 0,  
+>     "data": [  
+>         {  
+>             "id": "25",  
+>             "note": null,  
+>             "username": null,  
+>             "name": null,  
+>             "email": "1220959492@qq.com",  
+>             "signature": null,  
+>             "avatar": null  
+>         }  
+>     ]  
 > }
