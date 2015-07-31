@@ -38,7 +38,7 @@
  返回数据：  
 *     格式：JSON  
 *     result: 0->登录成功 1->传入参数错误! 2->Email格式错误! 3->密码长度错误（6~30）! 4->Email不存在! 5->密码错误!  
-*     备注：登录成功会返回token，之后和服务器的交互一般都要传入此token作为身份标识;登陆成功后需要使用子账号和密码登录云通讯服务器
+*     备注：登录成功会返回token，之后和服务器的交互一般都要传入此token作为身份标识;登陆成功后需要使用子账号和密码登录“云通讯”服务器，“云通讯IM” 文档地址：http://www.yuntongxun.com/api/im/readyJob#point_box
 *     示例：  
     * {  
 *         "result": 0,  
@@ -46,18 +46,18 @@
 *             "token": "2952594bbc00e388905bb195f0321633",  
 *             "username": null,  
 *             "avatar": null,  
-*             "signature": null,  
-*             "email": "sunxguo@163.com",  
-*             "phone": null,  
-*             "name": null,  
-*             "gender": null,  
-*             "contacts": null,  
-*             "time": "0000-00-00 00:00:00",  
-*             "device": "11",
-*             "subAccountSid": "7b66c5f8373611e58b68ac853d9d52fd", //子账户Id。由32个英文字母和阿拉伯数字组成的子账户唯一标识符
-*             "subToken": "ea19e12f6c83d792ceddb76c05c532c3",//子账户的授权令牌。由32个英文字母和阿拉伯数字组成
-*             "dateCreated": "2015-07-31 11:44:44",//子账户的创建时间
-*             "voipAccount": "88750900000003",//VoIP号码。由14位数字组成，用于客户端SDK登录，作为语音通话及IM功能的唯一标识帐号
-*             "voipPwd": "VQhIAA1e"//VoIP密码。由8位数字和字母组成
-*         }  
-*     }
+              "signature": null,  
+              "email": "sunxguo@163.com",  
+              "phone": null,  
+              "name": null,  
+              "gender": null,  
+              "contacts": null,  
+              "time": "0000-00-00 00:00:00",  
+              "device": "11",
+              "subAccountSid": "7b66c5f8373611e58b68ac853d9d52fd", //子账户Id。由32个英文字母和阿拉伯数字组成的子账户唯一标识符
+              "subToken": "ea19e12f6c83d792ceddb76c05c532c3",//子账户的授权令牌。由32个英文字母和阿拉伯数字组成
+              "dateCreated": "2015-07-31 11:44:44",//子账户的创建时间
+              "voipAccount": "88750900000003",//VoIP号码。由14位数字组成，用于客户端SDK登录，作为语音通话及IM功能的唯一标识帐号
+              "voipPwd": "VQhIAA1e"//VoIP密码。由8位数字和字母组成
+          }  
+      }
