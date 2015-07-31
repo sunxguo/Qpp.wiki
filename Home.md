@@ -5,6 +5,7 @@
 4. 添加好友API  
 5. 获取某用户信息API    
 6. 获取全部联系人API  
+
 ### 1.数据库基本结构
 用户  
 ![user](http://qpp.fengdukeji.com/uploads/wiki/user.png)  
