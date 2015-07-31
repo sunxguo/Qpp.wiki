@@ -119,8 +119,8 @@
         "dateCreated": "2015-07-31 14:37:17",  
         "voipAccount": "88750900000004",  
         "voipPwd": "1ls5WhnW"  
-    }  
-}
+    }}  
+
 
 ### 6.获取全部联系人API
  Http协议地址：http://qpp.fengdukeji.com/api/getAllContacts
@@ -145,6 +145,14 @@
             "email": "1220959492@qq.com",
             "signature": null,
             "avatar": null
+        },
+        {
+            "id": "26",
+            "note": null,
+            "username": null,
+            "name": null,
+            "email": "******@qq.com",
+            "signature": null,
+            "avatar": null
         }
     ]}
-
