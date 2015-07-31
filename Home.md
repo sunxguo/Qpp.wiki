@@ -53,6 +53,11 @@
             "gender": null,  
             "contacts": null,  
             "time": "0000-00-00 00:00:00",  
-            "device": "11"  
+            "device": "11",
+            "subAccountSid": "7b66c5f8373611e58b68ac853d9d52fd", //子账户Id。由32个英文字母和阿拉伯数字组成的子账户唯一标识符
+            "subToken": "ea19e12f6c83d792ceddb76c05c532c3",//子账户的授权令牌。由32个英文字母和阿拉伯数字组成
+            "dateCreated": "2015-07-31 11:44:44",//子账户的创建时间
+            "voipAccount": "88750900000003",//VoIP号码。由14位数字组成，用于客户端SDK登录，作为语音通话及IM功能的唯一标识帐号
+            "voipPwd": "VQhIAA1e"//VoIP密码。由8位数字和字母组成
         }  
     }
