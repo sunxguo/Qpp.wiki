@@ -35,7 +35,7 @@
      `}`  
 
 ### 3.登录API
- Http协议地址：http://qpp.fengdukeji.com/api/login
+ Http协议地址：http://qpp.fengdukeji.com/api/login  
  方法：POST  
  传入参数：1) email 2) password 3) device(设备唯一标识号)  
  返回数据：  
@@ -76,7 +76,7 @@
            }   
        } 
 ### 4.添加好友API
- Http协议地址：http://qpp.fengdukeji.com/api/addContact  
+ Http协议地址：http://qpp.fengdukeji.com/api/addContact    
  方法：POST  
  传入参数：1) token（登录时获取的身份认证token）  2) contactId（要添加好友的id）   
  返回数据：  
@@ -91,7 +91,7 @@
        } 
 
 ### 5.获取某用户信息API
- Http协议地址：http://qpp.fengdukeji.com/api/getUser
+ Http协议地址：http://qpp.fengdukeji.com/api/getUser  
  方法：GET  
  传入参数：1) token  2) id(用户id)
  返回数据：  
