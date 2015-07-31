@@ -72,3 +72,78 @@
                "voipPwd": "VQhIAA1e"//VoIP密码。由8位数字和字母组成   
            }   
        } 
+### 4.添加好友API
+ Http协议地址：http://qpp.fengdukeji.com/api/addContact
+ 方法：POST  
+ 传入参数：1) token（登录时获取的身份认证token）  2) contactId（要添加好友的id） 
+ 返回数据：  
+      格式：JSON  
+      result: 0->添加成功 1->传入参数错误! 2->token 错误或超时! 3->该好友不存在! 4->该好友已经添加过!   
+      备注：   
+
+      示例：  
+        {  
+           "result": 0,     
+           "data": "Added successfully!"  
+       } 
+
+### 5.获取某用户信息API
+ Http协议地址：http://qpp.fengdukeji.com/api/getUser
+ 方法：GET  
+ 传入参数：1) token  2) id(用户id)
+ 返回数据：  
+      格式：JSON  
+      result: 0->获取成功 1->传入参数错误! 2->token 错误或超时! 3->该用户不存在!   
+      备注：   
+
+      示例：
+      http://qpp.fengdukeji.com/api/getUser?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9
+        {  
+    "result": 0,  
+    "data": {  
+        "id": "24",  
+        "username": null,  
+        "avatar": null,  
+        "signature": null,  
+        "password": "2368afef033200664937bac5b7d2f679",  
+        "email": "sunxguo@163.com",  
+        "phone": null,  
+        "name": null,  
+        "gender": "2",  
+        "time": "2015-07-31 14:37:17",  
+        "device": "11",  
+        "token": "eb5de0806b857b34e3ec7ce2c1f55be9",  
+        "token_exptime": "1440920793",  
+        "subAccountSid": "966d754e374e11e58b68ac853d9d52fd",  
+        "subToken": "d0bda265a941fc858740eefe2ab45192",  
+        "dateCreated": "2015-07-31 14:37:17",  
+        "voipAccount": "88750900000004",  
+        "voipPwd": "1ls5WhnW"  
+    }  
+}
+
+### 6.获取全部联系人API
+ Http协议地址：http://qpp.fengdukeji.com/api/getAllContacts
+ 方法：GET  
+ 传入参数：1) token  2) id(用户id)
+ 返回数据：  
+      格式：JSON  
+      result: 0->获取成功 1->传入参数错误! 2->token 错误或超时!   
+      备注：   
+
+      示例：
+      http://qpp.fengdukeji.com/api/getAllContacts?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9
+{
+    "result": 0,
+    "data": [
+        {
+            "id": "25",
+            "note": null,
+            "username": null,
+            "name": null,
+            "email": "1220959492@qq.com",
+            "signature": null,
+            "avatar": null
+        }
+    ]
+}
