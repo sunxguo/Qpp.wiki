@@ -73,7 +73,7 @@
            }   
        } 
 ### 4.添加好友API
- Http协议地址：http://qpp.fengdukeji.com/api/addContact
+ Http协议地址：http://qpp.fengdukeji.com/api/addContact  
  方法：POST  
  传入参数：1) token（登录时获取的身份认证token）  2) contactId（要添加好友的id） 
  返回数据：  
@@ -131,19 +131,19 @@
       result: 0->获取成功 1->传入参数错误! 2->token 错误或超时!   
       备注：   
 
-      示例：
-      http://qpp.fengdukeji.com/api/getAllContacts?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9
-{
-    "result": 0,
-    "data": [
-        {
-            "id": "25",
-            "note": null,
-            "username": null,
-            "name": null,
-            "email": "1220959492@qq.com",
-            "signature": null,
-            "avatar": null
-        }
-    ]
-}
+>       示例：
+>       http://qpp.fengdukeji.com/api/getAllContacts?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9
+> {
+>     "result": 0,
+>     "data": [
+>         {
+>             "id": "25",
+>             "note": null,
+>             "username": null,
+>             "name": null,
+>             "email": "1220959492@qq.com",
+>             "signature": null,
+>             "avatar": null
+>         }
+>     ]
+> }
