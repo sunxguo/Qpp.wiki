@@ -40,7 +40,8 @@
       result: 0->登录成功 1->传入参数错误! 2->Email格式错误! 3->密码长度错误（6~30）! 4->Email不存在! 5->密码错误!  
       备注：登录成功会返回token，之后和服务器的交互一般都要传入此token作为身份标识;登陆成功后需要使用子账号和密码登录“云通讯”服务器    
       “云通讯IM” 文档地址：http://www.yuntongxun.com/api/im/readyJob#point_box  
->       可能用到的配置信息：  
+>       可能用到的配置信息：    
+>  
 >       ACCOUNT SID：aaf98f8944f35b130144f3b5412b0076  
 >       AUTH TOKEN：f708d6bf0d33463bac5313571e91cbe9  
 >       (开发) Rest URL：https://sandboxapp.cloopen.com:8883  
