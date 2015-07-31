@@ -55,16 +55,16 @@
            "result": 0,     
            "data": {     
                "token": "2952594bbc00e388905bb195f0321633",     
-               "username": null,     
-               "avatar": null,     
-               "signature": null,     
-               "email": "sunxguo@163.com",     
-               "phone": null,     
-               "name": null,     
-               "gender": null,     
-               "contacts": null,     
-               "time": "2015-07-31 11:44:44",     
-               "device": "11",   
+               "username": null,//Qpp号/用户名     
+               "avatar": null,//头像     
+               "signature": null,//签名     
+               "email": "sunxguo@163.com",//邮箱     
+               "phone": null,//手机号     
+               "name": null,//名字     
+               "gender": null,//性别     
+               "contacts": null,//     
+               "time": "2015-07-31 11:44:44",//     
+               "device": "11",//设备唯一标识号   
                "subAccountSid": "7b66c5f8373611e58b68ac853d9d52fd", //子账户Id。由32个英文字母和阿拉伯数字组成的子账户唯一标识符   
                "subToken": "ea19e12f6c83d792ceddb76c05c532c3",//子账户的授权令牌。由32个英文字母和阿拉伯数字组成   
                "dateCreated": "2015-07-31 11:44:44",//子账户的创建时间   
