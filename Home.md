@@ -128,14 +128,14 @@
 ### 6.获取全部联系人API
  Http协议地址：http://qpp.fengdukeji.com/api/getAllContacts  
  方法：GET  
- 传入参数：1) token  2) id(用户id)  
+ 传入参数：1) token
  返回数据：  
       格式：JSON  
       result: 0->获取成功 1->传入参数错误! 2->token 错误或超时!   
       备注：   
 
       示例：
-      http://qpp.fengdukeji.com/api/getAllContacts?id=24&token=eb5de0806b857b34e3ec7ce2c1f55be9
+      http://qpp.fengdukeji.com/api/getAllContacts?token=eb5de0806b857b34e3ec7ce2c1f55be9
   
     {
     "result": 0,
