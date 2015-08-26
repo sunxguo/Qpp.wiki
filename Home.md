@@ -5,6 +5,8 @@
 4. 添加好友API  
 5. 获取某用户信息API    
 6. 获取全部联系人API  
+7. 分享朋友圈  
+8. 获取某人分享的朋友圈列表
 
 ### 1.数据库基本结构
 用户  
@@ -159,3 +161,50 @@
             "avatar": null
         }
     ]}
+### 7.分享到朋友圈
+ Http协议地址：http://qpp.fengdukeji.com/api/share  
+ 方法：POST  
+ 传入参数：1) token 2）moment（例如{"type":1, "text":"测试", "images":['','']}）  
+
+ 返回数据：  
+      格式：JSON  
+      result: 0->获取成功 1->传入参数错误! 2->token 错误或超时!   
+      备注：   
+
+      示例：
+      http://qpp.fengdukeji.com/api/share  
+### 8.获取某人分享的朋友圈
+ Http协议地址：http://qpp.fengdukeji.com/api/getMonments    
+ 方法：GET  
+ 传入参数：1) token 2）userId（要获取人的Id）
+ 返回数据：  
+      格式：JSON  
+      result: 0->获取成功 1->传入参数错误! 2->token 错误或超时! 3->用户不存在   
+      备注：   
+
+      示例：
+      http://qpp.fengdukeji.com/api/getMonments?token=21f0511884461a35130503e2d046d91d&userId=24  
+  
+    {
+    "result": 0,
+    "data": [
+        {
+            "id": "3",
+            "userId": "24",
+            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "time": "2015-08-26 17:31:10"
+        },
+        {
+            "id": "1",
+            "userId": "24",
+            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "time": "0000-00-00 00:00:00"
+        },
+        {
+            "id": "2",
+            "userId": "24",
+            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "time": "0000-00-00 00:00:00"
+        }
+    ]
+}
