@@ -221,7 +221,7 @@
       示例：
       http://qpp.fengdukeji.com/api/getMonments?token=21f0511884461a35130503e2d046d91d&limit=12&offset=0  
   
-    {
+{
     "result": 0,
     "data": [
         {
@@ -229,7 +229,13 @@
             "userId": "24",
             "name": null,
             "avatar": null,
-            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "content": {
+                "text": "测试",
+                "images": [
+                    "https://gravatar.com/avatar/98aab0827aad9d1d51d06591bf8ab9fb?size=48",
+                    "https://gravatar.com/avatar/98aab0827aad9d1d51d06591bf8ab9fb?size=48"
+                ]
+            },
             "time": "2015-07-31 14:37:17"
         },
         {
@@ -237,7 +243,13 @@
             "userId": "24",
             "name": null,
             "avatar": null,
-            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "content": {
+                "text": "测试",
+                "images": [
+                    "https://gravatar.com/avatar/98aab0827aad9d1d51d06591bf8ab9fb?size=48",
+                    "https://gravatar.com/avatar/98aab0827aad9d1d51d06591bf8ab9fb?size=48"
+                ]
+            },
             "time": "2015-07-31 14:37:17"
         },
         {
@@ -245,7 +257,10 @@
             "userId": "24",
             "name": null,
             "avatar": null,
-            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "content": {
+                "text": "测试",
+                "images": []
+            },
             "time": "2015-07-31 14:37:17"
         }
     ]
