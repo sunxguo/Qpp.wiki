@@ -219,7 +219,7 @@
       备注：   
 
       示例：
-      http://qpp.fengdukeji.com/api/getMonments?token=21f0511884461a35130503e2d046d91d&limit=12&offset=0  
+      http://qpp.fengdukeji.com/api/getAllMonments?token=21f0511884461a35130503e2d046d91d&limit=12&offset=0  
   
 {
     "result": 0,
