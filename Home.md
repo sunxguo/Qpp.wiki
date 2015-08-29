@@ -6,7 +6,8 @@
 5. 获取某用户信息API    
 6. 获取全部联系人API  
 7. 分享朋友圈  
-8. 获取某人分享的朋友圈列表
+8. 获取某人分享的朋友圈列表  
+9. 获取我的朋友圈列表  
 
 ### 1.数据库基本结构
 用户  
@@ -205,6 +206,47 @@
             "userId": "24",
             "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
             "time": "0000-00-00 00:00:00"
+        }
+    ]
+}
+### 9.获取我的朋友圈
+ Http协议地址：http://qpp.fengdukeji.com/api/getAllMonments    
+ 方法：GET  
+ 传入参数：1) token  [可选 2)limit 数量,默认10 3)offset 偏移位置,默认0]
+ 返回数据：  
+      格式：JSON  
+      result: 0->获取成功 1->传入参数错误!    
+      备注：   
+
+      示例：
+      http://qpp.fengdukeji.com/api/getMonments?token=21f0511884461a35130503e2d046d91d&limit=12&offset=0  
+  
+    {
+    "result": 0,
+    "data": [
+        {
+            "id": "24",
+            "userId": "24",
+            "name": null,
+            "avatar": null,
+            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "time": "2015-07-31 14:37:17"
+        },
+        {
+            "id": "24",
+            "userId": "24",
+            "name": null,
+            "avatar": null,
+            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "time": "2015-07-31 14:37:17"
+        },
+        {
+            "id": "24",
+            "userId": "24",
+            "name": null,
+            "avatar": null,
+            "content": "{\"text\":\"\\u6d4b\\u8bd5\",\"images\":[]}",
+            "time": "2015-07-31 14:37:17"
         }
     ]
 }
